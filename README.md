@@ -1,4 +1,4 @@
-# :books: CSC580 AI II (Winter 2027)
+# :computer: CSC580 AI II (Winter 2027)
 
 Code and file repository for assignments and project.
 
