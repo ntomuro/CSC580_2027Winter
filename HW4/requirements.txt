@@ -1,0 +1,9 @@
+gymnasium>=1.0
+ale-py>=0.9
+opencv-python
+torch
+numpy
+matplotlib
+imageio
+imageio-ffmpeg
+ipykernel
