@@ -8,7 +8,7 @@ Following assignments are planned so far (as of Jan 2027).
 
 - Homework #1-2: :alien: K-armed Bandits
 - Homework #2: :robot: Cliff Walking
-- Homework #3: :deciduous_tree: Snake game
+- Homework #3: :snake: Snake game
 - Homework #4: :video_game: Atari Pong
 - Homework #5: :snail: Policy Gradients
 - Homework #6: :dog: RL in NLP/LLM
