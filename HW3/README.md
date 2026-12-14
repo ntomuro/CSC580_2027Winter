@@ -1,4 +1,4 @@
-# :deciduous_tree: CSC 580 HW#3  Snake Game by Q-Learning
+# :snake: CSC 580 HW#3  Snake Game by Q-Learning
 
 In HW#3 you teach a snake to play the Snake game by Q-Learning. Part 1: complete a Q-Learning agent (including the data
 structure of its Q-table), then train and evaluate it. Part 2: experiments on reward shaping (how the rewards we design
