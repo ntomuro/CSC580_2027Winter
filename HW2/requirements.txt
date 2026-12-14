@@ -1,0 +1,4 @@
+gymnasium>=1.2
+numpy
+matplotlib
+ipykernel
