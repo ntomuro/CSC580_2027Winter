@@ -18,14 +18,15 @@ There will also be a **Final Project** due at the end of the course.
 
 ## :rocket: Note
 
-Partial code files are provided for some assignments.  They are jupyter notebook files and are tested to run on Google Colab.  Your submission code are expected to run on Google Colab.  If you develop code on a different platform or environment, you must create a submission version that runs on Colab.
+Start-up code is provided for most assignments, mostly as Jupyter notebooks. Each assignment page has a
+**Setup** section: you can work on your own computer (recommended, e.g. VS Code with a virtual environment)
+or on Google Colab. Two exceptions: HW#3 (Snake) runs as Python scripts on your own computer only (it opens
+a graphics window), and HW#4 (Atari Pong) needs a GPU, so Colab is recommended there.
 
-:smiley: To copy a Jupyter notebook from this repository and use it in Google Colab, follow these steps:
+:smiley: To open a notebook from this repository in Google Colab:
 
-1. Find the .ipynb file in the GitHub repo.
-2. Click on the file to view its contents.
-3. Copy the URL of the notebook from your browser.
-4. Go to Google Colab.
-5. Click File -> Open notebook -> GitHub tab.
-6. Paste the GitHub URL into the search bar.
-7. Click Open to launch the notebook in Colab.
+1. Find the .ipynb file in the GitHub repo, click it, and copy its URL from your browser.
+2. In Google Colab, click File -> Open notebook -> GitHub tab.
+3. Paste the URL into the search bar and click Open.
+
+If the assignment also has .py files (e.g. HW#2 and HW#5), upload them to the Colab session as its assignment page explains.

@@ -5,6 +5,6 @@ Part 2 of HW#1 is to implement the k-armed bandit example on Slide 16 in lecture
 Your job is to fill the parts/cells indicated in the code and ensure your outputs look similar to what's shown in the start-up code. 
 You must also create a short write-up document.
 
-[**Assignment page**](https://condor.depaul.edu/ntomuro/courses/580/2027-winter/assign/HW1/hw1-2_2027winter.html)
+[**Assignment page**](https://condor.depaul.edu/ntomuro/courses/580/2027-winter/assign/HW1/HW1-2/hw1-2_2027winter.html)
 
 
