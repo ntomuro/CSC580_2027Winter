@@ -12,7 +12,7 @@ Following assignments are planned so far (as of Jan 2027).
 - Homework #4: :video_game: Atari Pong
 - Homework #5: :snail: Policy Gradients
 - Homework #6: :dog: RL in NLP/LLM
-- Default Final Project: :jack_o_lantern: World Model, RLVR, plus more  (TBD)
+- Default Final Project: :checkered_flag: Highway-Env driving (Option 1) or RLVR for an LLM (Option 2)
 
 There will also be a **Final Project** due at the end of the course.
 
